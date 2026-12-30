@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="editorial-paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CEFR Placement &amp; Fluency Planner — Verba Language House</title>
+  <meta name="description" content="Verba Language House in Boston — small-group Spanish, French, Japanese, and German seminars with interactive CEFR placement check and fluency timeline planner." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700&family=Source+Code+Pro:wght@400;500&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("vl_theme_v1");
+        if (t === "editorial-paper" || t === "library-linen" || t === "evening-seminar") {
+          document.documentElement.setAttribute("data-theme", t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Verba Language House Home">
+        <span class="brand-mark" aria-hidden="true">V</span>
+        <span class="brand-copy">
+          <span class="brand-name">Verba Language House</span>
+          <span class="brand-sub">Newbury St · Boston · CEFR A1–C1</span>
+        </span>
+      </a>
+      
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="index.html"><span class="nav-idx">01</span> Overview</a>
+        <a href="placement.html" aria-current="page"><span class="nav-idx">02</span> Placement &amp; Planner</a>
+        <a href="enroll.html"><span class="nav-idx">03</span> Enroll &amp; Trial</a>
+      </nav>
+      <div class="header-controls">
+        <div class="theme-switcher" role="group" aria-label="Color Theme">
+          <button type="button" class="theme-btn" data-theme-option="editorial-paper" aria-pressed="true">Paper</button>
+          <button type="button" class="theme-btn" data-theme-option="library-linen" aria-pressed="false">Linen</button>
+          <button type="button" class="theme-btn" data-theme-option="evening-seminar" aria-pressed="false">Ink</button>
+        </div>
+        <button type="button" id="mobile-menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle Menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+      
+      <div class="mobile-nav-list">
+        <a href="index.html"><span>01 / School Overview</span><span>→</span></a>
+        <a href="placement.html" aria-current="page"><span>02 / CEFR Placement &amp; Planner</span><span>→</span></a>
+        <a href="enroll.html"><span>03 / Enroll &amp; Trial Seminar</span><span>→</span></a>
+      </div>
+      <div class="mobile-theme-row">
+        <span class="mobile-theme-label">Theme</span>
+        <div class="theme-switcher" role="group" aria-label="Mobile Color Theme">
+          <button type="button" class="theme-btn" data-theme-option="editorial-paper" aria-pressed="true">Paper</button>
+          <button type="button" class="theme-btn" data-theme-option="library-linen" aria-pressed="false">Linen</button>
+          <button type="button" class="theme-btn" data-theme-option="evening-seminar" aria-pressed="false">Ink</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="top">
+    
+    <section class="page-band">
+      <div class="container">
+        <span class="index-tag">02 / Placement &amp; Study Planning</span>
+        <h1 class="section-title" style="margin-top: 10px;">CEFR Level Check &amp; Fluency Timeline Planner</h1>
+        <p class="section-desc" style="max-width: 64ch; margin-top: 8px;">
+          Estimate your current CEFR placement in under a minute, then map out how many weeks and guided hours it takes to reach your goal. Both tools transfer straight to your trial enrollment.
+        </p>
+      </div>
+    </section>
+
+    <section id="cefr" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="index-tag">Tool 01 / Diagnostic</span>
+          <h2 class="section-title">60-Second CEFR Level Estimator</h2>
+          <p class="section-desc">Select your target language and choose the description that best reflects your current comfort.</p>
+        </div>
+
+        <div id="cefr-tool" class="tool-grid">
+          <div class="panel-box">
+            <div class="control-group">
+              <span class="control-label">Target Language</span>
+              <div class="btn-row" role="group" aria-label="CEFR Language">
+                <button type="button" class="opt-btn" data-cefr-lang="Spanish" aria-pressed="true">Spanish</button>
+                <button type="button" class="opt-btn" data-cefr-lang="French" aria-pressed="false">French</button>
+                <button type="button" class="opt-btn" data-cefr-lang="Japanese" aria-pressed="false">Japanese</button>
+                <button type="button" class="opt-btn" data-cefr-lang="German" aria-pressed="false">German</button>
+              </div>
+            </div>
+
+            <div class="cefr-q">
+              <p class="cefr-q-title">1. Speaking Comfort</p>
+              <div class="btn-row">
+                <button type="button" class="opt-btn" data-cefr-q="q1" data-cefr-val="1" aria-pressed="true">Brand new / greetings</button>
+                <button type="button" class="opt-btn" data-cefr-q="q1" data-cefr-val="2" aria-pressed="false">Short daily sentences</button>
+                <button type="button" class="opt-btn" data-cefr-q="q1" data-cefr-val="3" aria-pressed="false">Tell stories &amp; opinions</button>
+                <button type="button" class="opt-btn" data-cefr-q="q1" data-cefr-val="4" aria-pressed="false">Debate fluently</button>
+              </div>
+            </div>
+
+            <div class="cefr-q">
+              <p class="cefr-q-title">2. Listening Comprehension</p>
+              <div class="btn-row">
+                <button type="button" class="opt-btn" data-cefr-q="q2" data-cefr-val="1" aria-pressed="true">Single slow words</button>
+                <button type="button" class="opt-btn" data-cefr-q="q2" data-cefr-val="2" aria-pressed="false">Clear slow dialogue</button>
+                <button type="button" class="opt-btn" data-cefr-q="q2" data-cefr-val="3" aria-pressed="false">Podcasts &amp; news gist</button>
+                <button type="button" class="opt-btn" data-cefr-q="q2" data-cefr-val="4" aria-pressed="false">Fast native films</button>
+              </div>
+            </div>
+
+            <div class="cefr-q">
+              <p class="cefr-q-title">3. Reading &amp; Scripts</p>
+              <div class="btn-row">
+                <button type="button" class="opt-btn" data-cefr-q="q3" data-cefr-val="1" aria-pressed="true">Signs &amp; menus only</button>
+                <button type="button" class="opt-btn" data-cefr-q="q3" data-cefr-val="2" aria-pressed="false">Short emails &amp; notes</button>
+                <button type="button" class="opt-btn" data-cefr-q="q3" data-cefr-val="3" aria-pressed="false">Articles &amp; essays</button>
+                <button type="button" class="opt-btn" data-cefr-q="q3" data-cefr-val="4" aria-pressed="false">Novels &amp; reports</button>
+              </div>
+            </div>
+
+            <div class="cefr-q" style="margin-bottom: 0;">
+              <p class="cefr-q-title">4. Prior Study Background</p>
+              <div class="btn-row">
+                <button type="button" class="opt-btn" data-cefr-q="q4" data-cefr-val="1" aria-pressed="true">None or apps only</button>
+                <button type="button" class="opt-btn" data-cefr-q="q4" data-cefr-val="2" aria-pressed="false">1–2 semesters</button>
+                <button type="button" class="opt-btn" data-cefr-q="q4" data-cefr-val="3" aria-pressed="false">2+ years / lived abroad</button>
+                <button type="button" class="opt-btn" data-cefr-q="q4" data-cefr-val="4" aria-pressed="false">Work in the language</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-box" aria-live="polite">
+            <span class="control-label" style="display:block; margin-bottom: 10px;">Estimated Placement</span>
+            <div id="cefr-level-out" class="cefr-badge-lg">Spanish · CEFR A1</div>
+            <h3 id="cefr-cohort-out" class="card-title" style="margin-bottom: 12px;">Foundations Seminar (A1)</h3>
+            <p class="section-desc" style="margin-bottom: 14px;">Recommended seminar focus for your first 8-week cycle:</p>
+            <ul id="cefr-focus-list" class="focus-list">
+              <li>Core pronunciation &amp; everyday greetings</li>
+            </ul>
+            <button type="button" id="cefr-enroll-btn" class="btn btn-primary" style="width: 100%;">
+              Reserve Trial at This Level →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="planner" class="section section-surface">
+      <div class="container">
+        <div class="section-head">
+          <span class="index-tag">Tool 02 / Timeline &amp; Tuition</span>
+          <h2 class="section-title">Fluency Timeline &amp; Tuition Estimator</h2>
+          <p class="section-desc">Compare weekly pace, estimated weeks to your next CEFR milestone, and exact cost per guided hour.</p>
+        </div>
+
+        <div id="fluency-planner" class="tool-grid">
+          <div class="panel-box">
+            <div class="control-group">
+              <span class="control-label">1. Language Track</span>
+              <div class="btn-row" role="group" aria-label="Planner Language">
+                <button type="button" class="opt-btn" data-plan-lang="Spanish" aria-pressed="true">Spanish</button>
+                <button type="button" class="opt-btn" data-plan-lang="French" aria-pressed="false">French</button>
+                <button type="button" class="opt-btn" data-plan-lang="Japanese" aria-pressed="false">Japanese</button>
+                <button type="button" class="opt-btn" data-plan-lang="German" aria-pressed="false">German</button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <span class="control-label">2. Target Milestone</span>
+              <div class="btn-row" role="group" aria-label="Target Goal">
+                <button type="button" class="opt-btn" data-plan-goal="Travel Survival" aria-pressed="false">Travel Survival</button>
+                <button type="button" class="opt-btn" data-plan-goal="Conversational Fluency" aria-pressed="true">Conversational Fluency</button>
+                <button type="button" class="opt-btn" data-plan-goal="Business / Exam Prep" aria-pressed="false">Business / Exam Prep</button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <span class="control-label">3. Seminar Format</span>
+              <div class="btn-row" role="group" aria-label="Seminar Format">
+                <button type="button" class="opt-btn" data-plan-format="group" aria-pressed="true">Small Group 2x/wk ($340/mo)</button>
+                <button type="button" class="opt-btn" data-plan-format="intensive" aria-pressed="false">Intensive 4x/wk ($620/mo)</button>
+                <button type="button" class="opt-btn" data-plan-format="private" aria-pressed="false">Private 1-on-1 ($780/mo)</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-box" aria-live="polite">
+            <span class="index-tag">Projected Study Plan</span>
+            <div class="kpi-grid">
+              <div class="kpi-cell">
+                <span class="kpi-lbl">Est. Timeline</span>
+                <span id="plan-weeks" class="kpi-val">24 weeks</span>
+              </div>
+              <div class="kpi-cell">
+                <span class="kpi-lbl">Guided Hours</span>
+                <span id="plan-hours" class="kpi-val">96 hrs</span>
+              </div>
+              <div class="kpi-cell">
+                <span class="kpi-lbl">Monthly Tuition</span>
+                <span id="plan-monthly" class="kpi-val">$340/mo</span>
+              </div>
+              <div class="kpi-cell">
+                <span class="kpi-lbl">Cost / Guided Hour</span>
+                <span id="plan-hourly" class="kpi-val">$21.25/hr</span>
+              </div>
+            </div>
+            <p id="plan-summary" class="section-desc" style="margin-bottom: 20px;">
+              Spanish · Conversational Fluency via Small Group Seminar (2x/wk) (4 guided hrs/week).
+            </p>
+            <button type="button" id="plan-carry-btn" class="btn btn-primary" style="width: 100%;">
+              Carry Study Plan to Enrollment →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Verba Language House</strong><br />
+        118 Newbury St, 4th Floor, Boston, MA 02116 · admissions@verbalanguage.example
+      </div>
+      <div class="footer-links">
+        <a href="index.html">01 Overview</a>
+        <a href="placement.html">02 Placement &amp; Planner</a>
+        <a href="enroll.html">03 Enroll &amp; Trial</a></div>
+    </div>
+  </footer>
+  <script src="app.js" defer></script>
+</body>
+</html>
